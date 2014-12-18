@@ -37,7 +37,7 @@ Before using the software, you could create a file where the channel you will us
 
 if you want to use channel 10, 14, 24 and 25 of eyesis4pi camera. The file channel.txt is an optionnal file. To use the software with the channel file, juste type 
 
-    ./listomvg  -i /path/to/image/directory  -o /path/to/directory/where/lists/should/be/ -m AA-BB-CC-DD-EE-FF  -c path/to/channel/file
+    ./listomvg  -i /path/to/image/directory  -o /path/to/directory/where/lists/should/be/ -m AA-BB-CC-DD-EE-FF  -d camera/folder/mountpoint
 
 where AA-BB-CC-DD-EE-FF is the mac address of the elphel camera. We could have some optionnal argument
 
@@ -54,16 +54,16 @@ We suppose here that we are in an openMVG folder with contains only an image fol
           images/
           channel.txt
 
-and we want to create the file lists.txt, located at openMVG/matches which is related to a subset of image that are in openMVG/images/folder. Then, supposing that we are in the openMVG folder, the commands to generate files are the following :
+and we want to create the file lists.txt, located at openMVG/matches which is related to the images that are in openMVG/images/folder. We also suppose that camera folder is mounted in directory /data/. Then, supposing that we are in the openMVG folder, the commands to generate files are the following :
 For lists.txt file with constant focal and principal point at the center of image, 
 
-     listomvg -i images/ -o matches/ -f 2050 -p 0 -m AA-BB-CC-DD-EE-FF
+     listomvg -i images/ -o matches/ -f 2050 -p 0 -m AA-BB-CC-DD-EE-FF -d /data/
 
-For lists.txt file using principal point and focal of calibration,
+For lists.txt file using rig structure, principal point and focal of calibration,
 
-      listomvg -i images/ -o matches/ -m AA-BB-CC-DD-EE-FF
+      listomvg -i images/ -o matches/ -m AA-BB-CC-DD-EE-FF -d /data/
 
-**For lists.txt file using principal point, focal of calibration and no rig structure, **
+For lists.txt file using principal point, focal of calibration and no rig structure,
 
-      listomvg -i images/ -o matches/ -r 0 -m AA-BB-CC-DD-EE-FF
- 
+      listomvg -i images/ -o matches/ -r 0 -m AA-BB-CC-DD-EE-FF -d /data/
+
