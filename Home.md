@@ -18,7 +18,7 @@ To clone the repository, use the command :
 
 To build the binaries using cmake, use the command : 
 
-    mkdir build; cd build; cmake ../src && make all
+    mkdir build; cd build; cmake .. && make all
 
 Now update your bash with the following command. !!! WARNING !!!  Please update the following
 command with the correct path of the listomvg folder !!!
