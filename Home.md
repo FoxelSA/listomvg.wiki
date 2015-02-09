@@ -6,7 +6,7 @@ The aim of this software is the creation of the file lists.txt needed by openMVG
 
 The listomvg comes with the following dependencies : 
 
-*  __libfastcal__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal)> (provided as sub-module)
+*  __libfastcal 1.1.2__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal)> (provided as sub-module)
 *  __libstlplus3__ (provided as submodule)
 
 ## Installation
