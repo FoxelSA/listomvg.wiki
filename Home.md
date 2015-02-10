@@ -20,6 +20,12 @@ To build the binaries using cmake, use the command :
 
     mkdir build; cd build; cmake .. && make all
 
+To build the documentation, in the build folder, type
+
+    make doc
+
+And the doc will be generated in a doc/ folder, at the root of the repository (i.e. at the same level that src/ and master CMakeLists.txt)
+
 Now update your bash with the following command. !!! WARNING !!!  Please update the following
 command with the correct path of the listomvg folder !!!
 
