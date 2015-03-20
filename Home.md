@@ -1,19 +1,19 @@
-= Overview - listOMVG =
+# Overview - listOMVG
 
 The aim of this software is the creation of the file lists.txt needed by openMVG to run the matches computation.
 
-== Usage ==
+## Usage
 
-See [https://github.com/FoxelSA/listomvg/wiki/Usage usage] page
+See [<b>Usage page</b>](Usage) <br />
 
-== Dependencies ==
+## Dependencies
 
 The listomvg comes with the following dependencies : 
 
 *  __libfastcal 1.1.2__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal)> (provided as sub-module)
 *  __libstlplus3__ (provided as submodule)
 
-== Installation ==
+## Installation
 
 To clone the repository, use the command : 
 
