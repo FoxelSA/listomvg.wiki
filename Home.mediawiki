@@ -1,12 +1,12 @@
-== Overview - listOMVG ==
+= Overview - listOMVG =
 
 The aim of this software is the creation of the file lists.txt needed by openMVG to run the matches computation.
 
-=== Usage ===
+== Usage ==
 
 See [https://github.com/FoxelSA/listomvg/wiki/Usage usage] page
 
-=== Dependencies ===
+== Dependencies ==
 
 The listomvg comes with the following dependencies : 
 
