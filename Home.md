@@ -12,7 +12,7 @@ The listomvg comes with the following dependencies :
 
 *  __libfastcal 1.1.2__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal)> (provided as sub-module)
 *  __libstlplus3__ (provided as submodule)
-*  __Doxygen___ (for the documentation)
+*  __Doxygen__ (for the documentation)
 
 ## Installation
 
