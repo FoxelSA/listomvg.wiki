@@ -1,4 +1,4 @@
-# Overview - listOMVG
+# Overview - listomvg
 
 The aim of this software is the creation of the file lists.txt needed by openMVG to run the matches computation.
 
