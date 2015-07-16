@@ -13,7 +13,7 @@ if you want to use channel 10, 14, 24 and 25 of eyesis4pi camera. The file chann
 
 where AA-BB-CC-DD-EE-FF is the mac address of the elphel camera. We could have some optionnal argument
 
-     -f  value   If you want to set a focal of value for all images
+     -f  value   If you want to set a constant focal value for all images
      -p  1/0     Use (or not) principal point of calibration. Default is 1 
      -r  1/0     Compute lists.txt for global method with rigid rig. Default is 1
      -a  timestamp  Lower bound of timestamp to be used in 3D reconstruction.
