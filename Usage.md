@@ -10,11 +10,11 @@ where the options are
      -o  string  output directory (mandatory)
      -m  string  mac address (mandatory)
      -d  string  mount point (mandatory) 
-     -f  value   (optionnal) If you want to set a constant focal value for all images
-     -p  1/0     (optionnal) Use (or not) principal point of calibration. Default is 1 
-     -r  1/0     (optionnal) Compute lists.txt for global method with rigid rig. Default is 1
-     -a  timestamp  (optionnal) Lower bound of timestamp to be used in 3D reconstruction.
-     -b  timestamp  (optionnal) Upper bound of timestamp to be used in 3D reconstruction.
+     -f  value   (optional) If you want to set a constant focal value for all images
+     -p  1/0     (optional) Use (or not) principal point of calibration. Default is 1 
+     -r  1/0     (optional) Compute lists.txt for global method with rigid rig. Default is 1
+     -a  timestamp  (optional) Lower bound of timestamp to be used in 3D reconstruction.
+     -b  timestamp  (optional) Upper bound of timestamp to be used in 3D reconstruction.
     
 
 ## Examples 
